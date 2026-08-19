@@ -16,3 +16,4 @@ COPY --from=builder /app/parcel-tracker .
 COPY tracker.db .
 
 CMD ["./parcel-tracker"]
+#просто нужно чтобы работало
